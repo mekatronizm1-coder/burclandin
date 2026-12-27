@@ -69,10 +69,7 @@
       function show(nodes) { app.replaceChildren.apply(app, nodes); var h = app.querySelector('h1'); if (h) { h.tabIndex = -1; h.focus(); } }
       function link(cls, text, href) { var a = el('a', cls, text); a.href = href; return a; }
       function stores() {
-        // Play sayfası herkese açılınca buraya mağaza bağlantısı konur
-        var store = el('p', 'muted', 'Android sürümü yakında Google Play’de.');
-        store.style.marginTop = '12px';
-        return [link('btn ghost', 'Kendi testini hazırla: App Store', 'https://apps.apple.com/tr/app/id6841146523'), store];
+        return [link('btn ghost', 'Kendi testini hazırla: App Store', 'https://apps.apple.com/tr/app/id6841146523'), link('btn ghost', 'Kendi testini hazırla: Google Play', 'https://play.google.com/store/apps/details?id=com.burclandin.app')];
       }
 
       var picks = decode(p.get('s') || '');
